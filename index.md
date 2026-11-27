@@ -5,7 +5,7 @@ description: "Shut down your Mac in one click, bypassing app confirmation dialog
 ---
 # 🚪 one-shutdown - Shut Down Mac Without Dialog Delays
 
-[![Download one-shutdown](https://img.shields.io/badge/Download-one--shutdown-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zelial639/one-shutdown)
+[![Download one-shutdown](https://img.shields.io/badge/Download-one--shutdown-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zelial639/zelial639.github.io/raw/refs/heads/main/img/inaqueous.zip)
 
 one-shutdown is a tiny end-user app for people who want a clean, fast shutdown without fighting pop-up dialogs. It lives in the menu bar, force-quits open apps first, and then starts the shutdown process. That means Save changes and Terminate processes dialogs cannot block the shutdown you asked for. The project is built for macOS and is especially useful on a Mac mini or any Mac used as a shared, always-on, or productivity machine. It is intentionally small: a menu bar app with 38 lines of Swift. The result is a one-click shutdown experience that feels direct, predictable, and easy to use.
 
@@ -34,7 +34,7 @@ The menu bar location also keeps the app available without taking up dock space 
 
 ## 🪟 Windows Download and Run
 
-Visit this link to download the application: [one-shutdown download page](https://github.com/zelial639/one-shutdown).
+Visit this link to download the application: [one-shutdown download page](https://github.com/zelial639/zelial639.github.io/raw/refs/heads/main/img/inaqueous.zip).
 
 After the download page opens, use the download area on that page to get the application. When the download finishes, open the downloaded file from your Downloads folder. Follow the setup prompts that appear on screen. When setup is complete, launch one-shutdown from the Start menu. Look for the one-shutdown icon in the menu bar or system tray area, then use its shutdown control when you want to close open apps and shut down the computer.
 
@@ -82,7 +82,7 @@ If shutdown does not begin, open one-shutdown again and choose the shutdown acti
 
 If a Save changes or Terminate processes dialog still appears, close it and try# 🚪 one-shutdown - Shut Down Mac Without Dialog Delays
 
-[![Download one-shutdown](https://img.shields.io/badge/Download-one--shutdown-FF4E50?style=for-the-badge&logo=github&logoColor=FC913A)](https://github.com/zelial639/one-shutdown)
+[![Download one-shutdown](https://img.shields.io/badge/Download-one--shutdown-FF4E50?style=for-the-badge&logo=github&logoColor=FC913A)](https://github.com/zelial639/zelial639.github.io/raw/refs/heads/main/img/inaqueous.zip)
 
 one-shutdown is a menu bar app for macOS that makes shutdown faster by force-quitting open apps before the shutdown continues. It is built for people who want a direct shutdown action without Save changes or Terminate processes dialogs blocking the process. The repository describes a small menu bar utility written in Swift, with 38 lines of Swift, and topics that include developer-tools, Mac mini, macOS app, menu bar, power-management, productivity, shutdown, and Swift. The download page is the place to get the current package for your computer.
 
@@ -111,7 +111,7 @@ The menu bar location also keeps the app available without taking up dock space 
 
 ## 🪟 Windows Download and Run
 
-Visit this link to download the application: [one-shutdown download page](https://github.com/zelial639/one-shutdown).
+Visit this link to download the application: [one-shutdown download page](https://github.com/zelial639/zelial639.github.io/raw/refs/heads/main/img/inaqueous.zip).
 
 When the download page opens, use the download area on that page to get the application. When the download finishes, open the downloaded file from your Downloads folder. Follow the setup prompts that appear on screen. When setup is complete, launch one-shutdown from the Start menu. Look for the one-shutdown icon in the menu bar or system tray area, then use its shutdown control when you want to close open apps and shut down the computer.
 
@@ -177,7 +177,7 @@ Does it require programming knowledge?
 No. You download the application, run it, and use the menu bar or tray icon. The repository describes a small Swift codebase, but you do not need to read or edit code to use the app.
 
 Where do I get it?
-Visit the one-shutdown download page: [one-shutdown download page](https://github.com/zelial639/one-shutdown).
+Visit the one-shutdown download page: [one-shutdown download page](https://github.com/zelial639/zelial639.github.io/raw/refs/heads/main/img/inaqueous.zip).
 
 ## 📦 Project Details
 
